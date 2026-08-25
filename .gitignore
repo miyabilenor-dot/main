@@ -1,0 +1,4 @@
+.env
+*.session
+telegram-mcp/data/
+__pycache__/
